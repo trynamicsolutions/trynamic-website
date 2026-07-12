@@ -40,12 +40,12 @@ VideoDecodeStats/
 WebStorage/
 
 # Keep local source/original images out of the published GitHub Pages artifact.
-Assets/Gemini_Generated_Image_cczzs3cczzs3cczz.png
-Assets/Gemini_Generated_Image_crnxkpcrnxkpcrnx.png
-Assets/Gemini_Generated_Image_gj3xk2gj3xk2gj3x.png
-Assets/Gemini_Generated_Image_hcwtabhcwtabhcwt.png
-Assets/Gemini_Generated_Image_mkfjlpmkfjlpmkfj.png
-Assets/Gemini_Generated_Image_ud3sy7ud3sy7ud3s.png
+Assets/patient_kit_contents_flatlay.png
+Assets/regulatory_certification_badges.png
+Assets/quality_compliance_certifications.png
+Assets/fda_iso_certifications.png
+Assets/modern_healthcare_architecture.png
+Assets/patient_safety_check.png
 Assets/Screenshot 2026-01-30 213942.png
 Assets/hero_index_new.png
 Assets/hero_index_new_optimized.jpg

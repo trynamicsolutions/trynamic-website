@@ -842,7 +842,8 @@ footer {
     font-size: 1.05rem;
 }
 
-.stayassist-workflow-tile {
+.stayassist-workflow-tile,
+.stayassist-benefit-tile {
     grid-column: span 3;
 }
 
@@ -906,7 +907,8 @@ footer {
         grid-column: span 2;
     }
 
-    .stayassist-workflow-tile {
+    .stayassist-workflow-tile,
+    .stayassist-benefit-tile {
         grid-column: span 1;
     }
 }
@@ -914,7 +916,8 @@ footer {
 @media (max-width: 768px) {
     .stayassist-section-intro,
     .stayassist-faq,
-    .stayassist-workflow-tile {
+    .stayassist-workflow-tile,
+    .stayassist-benefit-tile {
         grid-column: span 1;
     }
 

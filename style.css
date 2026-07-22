@@ -736,3 +736,212 @@ footer {
         max-width: 100%;
     }
 }
+
+/* --- 7. STAYASSIST NATIVE PAGE HELPERS --- */
+@media (max-width: 1100px) and (min-width: 769px) {
+    .nav-links {
+        gap: 1.35rem;
+    }
+
+    .nav-links li a {
+        font-size: 0.78rem;
+    }
+}
+
+.stayassist-native .tile-feature-content h2,
+.stayassist-native .tile-blog-post h2 {
+    color: #ffffff;
+}
+
+.stayassist-tile-title {
+    font-size: 1.17em;
+}
+
+.stayassist-detail-copy {
+    margin-top: 1.25rem !important;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1rem !important;
+    font-weight: 400 !important;
+    line-height: 1.65 !important;
+    letter-spacing: 0 !important;
+}
+
+.stayassist-detail-list {
+    margin-top: 1.5rem;
+    list-style: none;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.95rem;
+}
+
+.stayassist-detail-list li {
+    padding: 0.85rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stayassist-detail-list li:first-child {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stayassist-detail-list strong,
+.stayassist-detail-list span {
+    display: block;
+}
+
+.stayassist-detail-list strong {
+    margin-bottom: 0.25rem;
+    color: #ffffff;
+    font-size: 0.98rem;
+}
+
+.stayassist-detail-list span {
+    line-height: 1.55;
+}
+
+.stayassist-pilot-list {
+    counter-reset: stayassist-pilot;
+}
+
+.stayassist-pilot-list li {
+    position: relative;
+    min-height: 4.5rem;
+    padding-left: 3rem;
+    counter-increment: stayassist-pilot;
+}
+
+.stayassist-pilot-list li::before {
+    content: "0" counter(stayassist-pilot);
+    position: absolute;
+    top: 0.85rem;
+    left: 0;
+    color: rgba(255, 255, 255, 0.48);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+}
+
+.stayassist-section-intro,
+.stayassist-faq {
+    grid-column: span 6;
+}
+
+.stayassist-section-intro {
+    min-height: auto;
+}
+
+.stayassist-section-intro h2,
+.stayassist-faq h2 {
+    max-width: 1050px;
+    color: #ffffff;
+    font-size: clamp(2rem, 4vw, 4rem);
+}
+
+.stayassist-section-intro p {
+    max-width: 800px;
+    margin-top: 1.25rem;
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 1.05rem;
+}
+
+.stayassist-workflow-tile,
+.stayassist-benefit-tile {
+    grid-column: span 3;
+}
+
+.stayassist-faq-list {
+    margin-top: 2.5rem;
+}
+
+.stayassist-faq details {
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.stayassist-faq details:last-child {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.stayassist-faq summary {
+    position: relative;
+    padding: 1.5rem 3.5rem 1.5rem 0;
+    color: #ffffff;
+    cursor: pointer;
+    list-style: none;
+    font-size: clamp(1rem, 1.4vw, 1.2rem);
+    font-weight: 700;
+}
+
+.stayassist-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.stayassist-faq summary::after {
+    content: "+";
+    position: absolute;
+    top: 50%;
+    right: 0.5rem;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.6rem;
+    font-weight: 300;
+    transform: translateY(-50%);
+}
+
+.stayassist-faq details[open] summary::after {
+    content: "−";
+}
+
+.stayassist-faq details p {
+    max-width: 900px;
+    padding: 0 3.5rem 1.6rem 0;
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 0.98rem;
+    line-height: 1.7;
+}
+
+.stayassist-faq summary:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+}
+
+@media (max-width: 1200px) {
+    .stayassist-section-intro,
+    .stayassist-faq {
+        grid-column: span 2;
+    }
+
+    .stayassist-workflow-tile,
+    .stayassist-benefit-tile {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .stayassist-section-intro,
+    .stayassist-faq,
+    .stayassist-workflow-tile,
+    .stayassist-benefit-tile {
+        grid-column: span 1;
+    }
+
+    .stayassist-section-intro,
+    .stayassist-faq {
+        padding: 2rem 1.5rem;
+    }
+
+    .stayassist-faq summary {
+        padding-right: 2.5rem;
+    }
+
+    .stayassist-faq details p {
+        padding-right: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

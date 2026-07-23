@@ -945,3 +945,189 @@ footer {
         animation-iteration-count: 1 !important;
     }
 }
+
+/* --- 8. QR LINK HUB --- */
+.link-hub-page {
+    min-height: 100vh;
+    padding: 0;
+    background:
+        radial-gradient(circle at 15% 10%, rgba(255, 255, 255, 0.12), transparent 28rem),
+        #050505;
+    color: var(--text-primary);
+}
+
+.link-hub-shell {
+    width: 100%;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: max(2rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right))
+        max(2rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+}
+
+.link-hub-card {
+    width: min(100%, 620px);
+    padding: clamp(1.5rem, 5vw, 3rem);
+    background: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 28px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.38);
+}
+
+.link-hub-brand {
+    display: flex;
+    justify-content: center;
+}
+
+.link-hub-brand img {
+    display: block;
+    width: min(100%, 210px);
+    height: auto;
+}
+
+.link-hub-intro {
+    max-width: 480px;
+    margin: 2rem auto 0;
+    text-align: center;
+}
+
+.link-hub-eyebrow {
+    display: block;
+    margin-bottom: 0.65rem;
+    color: var(--text-secondary);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.link-hub-intro h1 {
+    font-size: clamp(2rem, 8vw, 3.25rem);
+    letter-spacing: -0.055em;
+}
+
+.link-hub-intro p {
+    margin-top: 0.85rem;
+    color: var(--text-secondary);
+    font-size: clamp(0.95rem, 3vw, 1.05rem);
+    line-height: 1.65;
+}
+
+.link-hub-links {
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 2.25rem;
+}
+
+.link-hub-link {
+    min-height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding: 0.9rem 1.15rem 0.9rem 1.25rem;
+    color: var(--text-primary);
+    background: #ffffff;
+    border: 1px solid #d8d8d8;
+    border-radius: 16px;
+    transition:
+        color 180ms ease,
+        background-color 180ms ease,
+        border-color 180ms ease,
+        transform 180ms ease;
+}
+
+.link-hub-link span:first-child {
+    display: grid;
+    gap: 0.16rem;
+}
+
+.link-hub-link strong {
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+}
+
+.link-hub-link small {
+    color: var(--text-secondary);
+    font-size: 0.76rem;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+.link-hub-link-primary,
+.link-hub-link:hover {
+    color: #ffffff;
+    background: #050505;
+    border-color: #050505;
+    transform: translateY(-2px);
+}
+
+.link-hub-link-primary small,
+.link-hub-link:hover small {
+    color: rgba(255, 255, 255, 0.68);
+}
+
+.link-hub-link-primary:hover {
+    background: #252525;
+    border-color: #252525;
+}
+
+.link-hub-link:focus-visible,
+.link-hub-footer a:focus-visible {
+    outline: 3px solid #1267e9;
+    outline-offset: 3px;
+}
+
+.link-hub-arrow {
+    flex: 0 0 auto;
+    font-size: 1.25rem;
+    line-height: 1;
+}
+
+.link-hub-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.45rem;
+    margin-top: 2rem;
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.link-hub-footer a {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+}
+
+@media (max-width: 480px) {
+    .link-hub-shell {
+        align-items: start;
+        padding-right: 0;
+        padding-left: 0;
+    }
+
+    .link-hub-card {
+        min-height: 100vh;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+    }
+}
+
+@media (hover: none) {
+    .link-hub-link:hover {
+        color: var(--text-primary);
+        background: #ffffff;
+        border-color: #d8d8d8;
+        transform: none;
+    }
+
+    .link-hub-link-primary:hover {
+        color: #ffffff;
+        background: #050505;
+        border-color: #050505;
+    }
+}

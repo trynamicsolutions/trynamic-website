@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description"
+        content="Connect with Trynamic Solutions, explore StayAssist and patient admission kits, or start a WhatsApp conversation.">
+    <title>Connect with Trynamic Solutions</title>
+
+    <link rel="canonical" href="https://trynamic.in/connect.html">
+    <meta property="og:title" content="Connect with Trynamic Solutions">
+    <meta property="og:description"
+        content="Explore Trynamic Solutions, StayAssist, patient admission kits and our professional contact channels.">
+    <meta property="og:image" content="https://trynamic.in/Assets/logo.png">
+    <meta property="og:url" content="https://trynamic.in/connect.html">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W64H219043"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag("js", new Date());
+        gtag("config", "G-W64H219043");
+    </script>
+</head>
+
+<body class="link-hub-page">
+    <main class="link-hub-shell">
+        <section class="link-hub-card" aria-labelledby="link-hub-title">
+            <div class="link-hub-brand">
+                <img src="Assets/logo.png" alt="Trynamic Solutions" width="427" height="155" decoding="async">
+            </div>
+
+            <div class="link-hub-intro">
+                <span class="link-hub-eyebrow">Healthcare solutions</span>
+                <h1 id="link-hub-title">Trynamic Solutions</h1>
+                <p>Patient comfort, smarter hospital experiences and the right support—all in one place.</p>
+            </div>
+
+            <nav class="link-hub-links" aria-label="Trynamic Solutions links">
+                <a class="link-hub-link link-hub-link-primary" href="https://trynamic.in/stayassist.html"
+                    target="_blank" rel="noopener noreferrer" data-link-name="stayassist" data-link-position="1"
+                    aria-label="Explore StayAssist (opens in a new tab)">
+                    <span>
+                        <strong>StayAssist</strong>
+                        <small>Smart patient admission kit</small>
+                    </span>
+                    <span class="link-hub-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a class="link-hub-link" href="https://trynamic.in/patient-welcome-kit.html" target="_blank"
+                    rel="noopener noreferrer" data-link-name="patient_admission_kit" data-link-position="2"
+                    aria-label="Explore the Patient Admission Kit (opens in a new tab)">
+                    <span>
+                        <strong>Patient Admission Kit</strong>
+                        <small>Comfort and essentials for every stay</small>
+                    </span>
+                    <span class="link-hub-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a class="link-hub-link" href="https://trynamic.in/" target="_blank" rel="noopener noreferrer"
+                    data-link-name="trynamic_website" data-link-position="3"
+                    aria-label="Visit the Trynamic Solutions website (opens in a new tab)">
+                    <span>
+                        <strong>Trynamic Website</strong>
+                        <small>Discover our healthcare solutions</small>
+                    </span>
+                    <span class="link-hub-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a class="link-hub-link" href="https://www.linkedin.com/in/trynamic-solutions-3a82a0358"
+                    target="_blank" rel="noopener noreferrer" data-link-name="linkedin" data-link-position="4"
+                    aria-label="Connect with Trynamic Solutions on LinkedIn (opens in a new tab)">
+                    <span>
+                        <strong>LinkedIn</strong>
+                        <small>Follow our professional updates</small>
+                    </span>
+                    <span class="link-hub-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a class="link-hub-link"
+                    href="https://wa.me/918240880038?text=Hello%20Trynamic%20Solutions%2C%20I%20found%20you%20through%20your%20QR%20code%20and%20would%20like%20to%20know%20more."
+                    target="_blank" rel="noopener noreferrer" data-link-name="whatsapp" data-link-position="5"
+                    aria-label="Message Trynamic Solutions on WhatsApp (opens in a new tab)">
+                    <span>
+                        <strong>WhatsApp</strong>
+                        <small>Start a conversation with our team</small>
+                    </span>
+                    <span class="link-hub-arrow" aria-hidden="true">↗</span>
+                </a>
+            </nav>
+
+            <footer class="link-hub-footer">
+                <span>Trynamic Solutions</span>
+                <span aria-hidden="true">·</span>
+                <a href="https://trynamic.in/" target="_blank" rel="noopener noreferrer">trynamic.in</a>
+            </footer>
+        </section>
+    </main>
+
+    <script>
+        document.querySelectorAll("[data-link-name]").forEach(function (link) {
+            link.addEventListener("click", function () {
+                if (typeof window.gtag !== "function") {
+                    return;
+                }
+
+                window.gtag("event", "qr_link_click", {
+                    link_name: link.dataset.linkName,
+                    link_position: Number(link.dataset.linkPosition),
+                    transport_type: "beacon"
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
